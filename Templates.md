@@ -8,6 +8,9 @@
 - **[Removing a Template](#removing-a-template)**
   - [CLI](#cli-1)
   - [GUI](#gui-1)
+- **[Restore a Template](#restore-a-template)**
+- **[Ignore a Template](#ignore-a-template)**
+
 
 ## What are Templates
 
@@ -27,6 +30,9 @@ rofi.color-urgent:                   #COLOR0, #d6b48d, #22231D, #d6b48d, #COLORX
 rofi.color-active:                   #COLOR0, #COLORX14, #COLOR0, #COLORX14, #COLOR0
 rofi.color-window:                   #COLOR0, #COLORACT, #COLORIN
 ```
+
+You can install a set of default templates with a script included with `wpgtk`
+just follow this [steps](https://github.com/deviantfero/wpgtk/wiki/Installation#default-templates)
 
 ## Default Keywords
 
@@ -77,3 +83,19 @@ wpg -xl
 
 After selecting the Template you wish to remove, click the `Remove` button under the Templates tab 
 
+## Restore a Template
+
+If you're coming from a fresh install and keep your `.base` files somewhere
+you are probably gonna want them back without going through the hassle of re-adding them
+so here's an easy way to re-attach this base files to their respective configuration files
+
+```
+wpg -y ./path/to/config ./path/to/basefile.base
+```
+
+## Ignore a Template
+
+If you don't want to delete a template but don't want to apply a new colorscheme to it
+simply add a coment in the first line of the `.base` that says `wpgtk-ignore`, this way
+the template remains in your added templates but is ignored in each colorscheme change,
+use a format that is ignored by that configuration or text file.
