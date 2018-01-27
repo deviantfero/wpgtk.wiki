@@ -11,7 +11,8 @@ let's you create templates from any textfile and will replace keywords on it on
 the fly, allowing for great styling and theming possibilities.
 
 * [Installation](https://github.com/deviantfero/wpgtk/wiki/Installation)
-* [Usage](https://github.com/deviantfero/wpgtk/wiki/Usage)
-* [Templates](https://github.com/deviantfero/wpgtk/wiki/Templates)
-* [Configuration](https://github.com/deviantfero/wpgtk/wiki/Configuration)
-* [Custom Keywords](https://github.com/deviantfero/wpgtk/wiki/Custom-Keywords)
+* Usage
+  * [Colorschemes](https://github.com/deviantfero/wpgtk/wiki/Colorschemes)
+  * [Templates](https://github.com/deviantfero/wpgtk/wiki/Templates)
+  * [Configuration](https://github.com/deviantfero/wpgtk/wiki/Configuration)
+  * [Custom Keywords](https://github.com/deviantfero/wpgtk/wiki/Custom-Keywords)
