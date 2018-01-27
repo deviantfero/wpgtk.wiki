@@ -64,6 +64,8 @@ wpg -xa ./path/to/file
 
 ### GUI
 
+![img-1](https://i.imgur.com/xrjA5QZ.png)
+
 Using the `Add` button under the Templates tab
 
 ## Remove a Template
@@ -82,6 +84,8 @@ wpg -xl
 ### GUI
 
 After selecting the Template you wish to remove, click the `Remove` button under the Templates tab 
+
+![img-1](https://i.imgur.com/xrjA5QZ.png)
 
 ## Restore a Template
 
