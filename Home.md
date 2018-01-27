@@ -10,3 +10,4 @@ let's you create templates from any textfile and will replace keywords on it on
 the fly, allowing for great styling and theming possibilities.
 
 * [Installation](https://github.com/deviantfero/wpgtk/wiki/Installation)
+* [Usage](https://github.com/deviantfero/wpgtk/wiki/Usage)
