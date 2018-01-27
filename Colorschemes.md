@@ -108,7 +108,7 @@ If you have a terminal that doesn't use Xresources to load their colors, you nee
 
 ```
 (cat $HOME/.config/wpg/sequences &)
-# or wpg -t (it's way slower)
+# or (wpg -t &) (it's way slower)
 ```
 
 ## Restore on Startup
