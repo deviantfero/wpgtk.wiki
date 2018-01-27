@@ -32,4 +32,4 @@ You can now place these keywords in any `.base` files and they will be by the
 value on the right when the colorscheme is applied, this allows for things like
 unified fonts across various configuration files and other amazing things.
 
-![keyword-tab](https://imgur.com/a/F8CrX)
+![keyword-tab](https://i.imgur.com/XmmKN61.png)
