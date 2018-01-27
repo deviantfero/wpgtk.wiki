@@ -8,6 +8,8 @@
 - **[Edit a Colorscheme](#edit-a-colorscheme)**
     - [CLI](#cli-2)
     - [GUI](#gui-2)
+- **[Restore on Terminals](#restore-on-terminals)**
+- **[Restore on Startup](#restore-on-startup)**
 
 
 
@@ -90,3 +92,17 @@ wpg -z wallpaper.jpg
 Here you can edit your colorscheme at your leisure, nothing is out of reach! make sure you save your colorscheme after you edit, otherwise changes will have no effect whatsoever.
 
 Auto-adjust will give you fg and bg colors based on the first 8 colors and shuffle moves around all colors except the first one and last one (since they're bg and fg), same as the -z flag.
+
+## Restore on Terminals
+
+If you have a terminal that doesn't use Xresources to load their colors, you need to add the following to your
+`.bashrc`, `.zshrc` or whatever shell config file you have to restore your colorscheme when starting a new terminal.
+
+```
+(cat $HOME/.config/wpg/sequences &)
+```
+
+## Restore on Startup
+
+In order to restore the colorscheme applied at startup, `wpg` creates a small script that you can
+execute in your startup scripts, it is located under `$HOME/.config/wpg/wp-init.sh`.
