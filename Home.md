@@ -14,3 +14,4 @@ the fly, allowing for great styling and theming possibilities.
 * [Usage](https://github.com/deviantfero/wpgtk/wiki/Usage)
 * [Templates](https://github.com/deviantfero/wpgtk/wiki/Templates)
 * [Configuration](https://github.com/deviantfero/wpgtk/wiki/Configuration)
+* [Custom Keywords](https://github.com/deviantfero/wpgtk/wiki/Custom-Keywords)
