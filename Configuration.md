@@ -1,5 +1,5 @@
 `wpgtk` loads it's configuration from `$HOME/.config/wpg/wpg.conf` this are the default values
-the `keywords` section is explained `here`.
+the `keywords` section is explained [here](https://github.com/deviantfero/wpgtk/wiki/CustomKeywords).
 
 ```python
 [wpgtk]
