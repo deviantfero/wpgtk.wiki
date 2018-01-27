@@ -5,8 +5,9 @@
 - **[Adding a Template](#adding-a-template)**
   - [CLI](#cli)
   - [GUI](#gui)
-
-![templates-tab](https://i.imgur.com/9eL8FIH.png)
+- **[Removing a Template](#removing-a-template)**
+  - [CLI](#cli-1)
+  - [GUI](#gui-1)
 
 ## What are Templates
 
@@ -40,7 +41,9 @@ COLORIN   # for inactive color
 COLORBG  
 COLORTOOL # for tooltips (needed in old templates)
 ```
+
 ## Adding a Template
+
 This will create a backup in the location specified under `filename.bak`
 to avoid losing any precious data if you regret adding the file later, 
 it also creates a copy of that file under `$HOME/.config/wpg/templates`
@@ -48,11 +51,29 @@ with the `.base` extension, in which you can edit and place keywords
 for `wpgtk` to replace.
 
 ### CLI
+
 ```
 wpg -xa ./path/to/file
 ```
 
 ### GUI
+
 Using the `Add` button under the Templates tab
 
+## Remove a Template
+
+This will remove the `.base` file from your `templates` folder, it will not
+restore your backup, you'll have to do that yourself if you wish to, the config
+file that remains will have the latest colorscheme applied.
+
+### CLI
+```
+wpg -xd basefilename.base
+# you can get a list of these names with
+wpg -xl
+```
+
+### GUI
+
+After selecting the Template you wish to remove, click the `Remove` button under the Templates tab 
 
