@@ -6,7 +6,7 @@ to mix and edit the colorschemes generated and save them with their respective
 wallpapers, having light and dark themes, hackable and fast GTK+ theme made 
 specifically for `wpgtk` and custom keywords and values to replace in templates.
 
-In short, `wpgtk` is a colorscheme manager with a template system attached which
+In short, `wpgtk` is a colorscheme/wallpaper manager with a template system attached which
 let's you create templates from any textfile and will replace keywords on it on
 the fly, allowing for great styling and theming possibilities.
 
