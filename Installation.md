@@ -6,7 +6,7 @@
     - [Pip](#pip)
     - [Official Packages](#official-packages)
     - [Git](#git)
-    - [Themes](#themes)
+    - [Default Templates](#default-templates)
 
 
 ## Requirements
@@ -36,7 +36,7 @@ cd wpgtk
 sudo pip install .
 ```
 
-### Themes
+### Default Templates
 `wpgtk` works with every text file you can give to it, but to make the process easier
 a script is included that will let you install default templates for most common software
 this script is called `wpg-install.sh`, and it's available after the installation of `wpgtk`
@@ -47,12 +47,12 @@ this script is called `wpg-install.sh`, and it's available after the installatio
   Options:
   -h   Display this message
   -v   Display script version
-  -o   Install openbox themes
-  -t   Install tint2 theme
-  -g   Install gtk theme
+  -o   Install openbox template
+  -t   Install tint2 template
+  -g   Install gtk template
   -i   Install icon-set
-  -r   Install rofi theme
-  -I   Install i3 theme
-  -p   Install polybar theme
+  -r   Install rofi template
+  -I   Install i3 template
+  -p   Install polybar template
   ```
-You can combine flags in this script to install several themes at the same time, these themes will be installed in their respective folders, and will work with `wpg` without any modifications, your original config files will be backed up as `filename.bak`.
+You can combine flags in this script to install several templates at the same time, these templates will be installed in their respective folders, and will work with `wpg` without any modifications, your original config files will be backed up as `filename.bak`.
