@@ -1,3 +1,13 @@
+## Table of Contents
+
+- **[Requirements](#requirements)**
+    - [Dependencies](#dependencies)
+- **[Installation](#installation)**
+    - [Pip](#pip)
+    - [Official Packages](#official-packages)
+    - [Git](#git)
+
+
 ## Requirements
 
 ### Dependencies
