@@ -12,3 +12,5 @@ the fly, allowing for great styling and theming possibilities.
 
 * [Installation](https://github.com/deviantfero/wpgtk/wiki/Installation)
 * [Usage](https://github.com/deviantfero/wpgtk/wiki/Usage)
+* [Templates](https://github.com/deviantfero/wpgtk/wiki/Templates)
+* [Configuration](https://github.com/deviantfero/wpgtk/wiki/Configuration)
