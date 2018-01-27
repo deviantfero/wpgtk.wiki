@@ -39,7 +39,7 @@ sudo pip install .
 ### Themes
 `wpgtk` works with every text file you can give to it, but to make the process easier
 a script is included that will let you install default templates for most common software
-this script is called `wpg-install.sh`
+this script is called `wpg-install.sh`, and it's available after the installation of `wpgtk`
 
 ```
   echo "Usage :  wpg-install.sh [options] [--]
