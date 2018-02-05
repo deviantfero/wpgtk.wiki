@@ -44,8 +44,6 @@ COLOR0 through COLOR9
 COLORX10 through COLORX15
 COLORACT  # for active color
 COLORIN   # for inactive color
-COLORBG  
-COLORTOOL # for tooltips (needed in old templates)
 ```
 
 ## Adding a Template
