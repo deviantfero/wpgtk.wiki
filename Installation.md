@@ -18,7 +18,7 @@
 * python-imaging
 * Pillow (python)
 * xsltproc
-* pywal
+* pywal (depends on imagemagick)
 
 ## Installation
 
