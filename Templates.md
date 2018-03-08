@@ -25,10 +25,10 @@ A tipical template will look like this `rofi.base`
 ```
 rofi.columns:                        1
 rofi.font:                           roboto mono 10
-rofi.color-normal:                   #COLOR0, #COLORX15, #COLOR0, #COLORACT, #COLORX15
-rofi.color-urgent:                   #COLOR0, #d6b48d, #22231D, #d6b48d, #COLORX15
-rofi.color-active:                   #COLOR0, #COLORX14, #COLOR0, #COLORX14, #COLOR0
-rofi.color-window:                   #COLOR0, #COLORACT, #COLORIN
+rofi.color-normal:                   #<COLOR0>, #<COLOR15>, #<COLOR0>, #<COLORACT>, #<COLOR15>
+rofi.color-urgent:                   #<COLOR0>, #d6b48d, #22231D, #d6b48d, #<COLOR15>
+rofi.color-active:                   #<COLOR0>, #<COLOR14>, #<COLOR0>, #<COLOR14>, #<COLOR0>
+rofi.color-window:                   #<COLOR0>, #<COLORACT>, #<COLORIN>
 ```
 
 You can install a set of default templates with a script included with `wpgtk`
@@ -40,10 +40,13 @@ Here are the default keywords included with `wpgtk`, these might change with
 the passage of time.
 
 ```
-COLOR0 through COLOR9
-COLORX10 through COLORX15
-COLORACT  # for active color
-COLORIN   # for inactive color
+<COLOR0>
+<COLOR1>
+<COLOR2>
+...
+<COLOR15>   # all the way up to <COLOR15>
+<COLORACT>  # for active color
+<COLORIN>   # for inactive color
 ```
 
 ## Adding a Template
