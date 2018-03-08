@@ -103,4 +103,4 @@ wpg -y ./path/to/config ./path/to/basefile.base
 If you don't want to delete a template but don't want to apply a new colorscheme to it
 simply add a coment in the first line of the `.base` that says `wpgtk-ignore`, this way
 the template remains in your added templates but is ignored in each colorscheme change,
-use a format that is ignored by that configuration or text file.
+when adding that keyword, use a format that is ignored by that configuration or text file.
