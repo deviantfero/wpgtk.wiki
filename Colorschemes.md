@@ -96,11 +96,12 @@ wpg -z wallpaper.jpg
 
 ### GUI
 ![colors](https://i.imgur.com/YAbiNTJ.png)
-![editor](https://i.imgur.com/2Ysk6Yd.png)
-
-Here you can edit your colorscheme at your leisure, nothing is out of reach! make sure you save your colorscheme after you edit, otherwise changes will have no effect whatsoever.
 
 Auto-adjust will give you fg and bg colors based on the first 8 colors and shuffle moves around all colors except the first one and last one (since they're bg and fg), same as the -z flag.
+
+![editor](https://i.imgur.com/2Ysk6Yd.png)
+
+Here you can edit your colorscheme at your leisure, nothing is out of reach! make sure you save your colorscheme after you edit, otherwise changes will have no effect whatsoever, adjust the lightness and saturation to achieve other tones of the same color, or choose a random color from the image itself.
 
 ## Restore on Terminals
 
