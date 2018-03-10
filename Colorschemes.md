@@ -96,6 +96,7 @@ wpg -z wallpaper.jpg
 
 ### GUI
 ![colors](https://i.imgur.com/YAbiNTJ.png)
+![editor](https://i.imgur.com/2Ysk6Yd.png)
 
 Here you can edit your colorscheme at your leisure, nothing is out of reach! make sure you save your colorscheme after you edit, otherwise changes will have no effect whatsoever.
 
