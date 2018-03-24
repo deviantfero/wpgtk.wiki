@@ -104,7 +104,7 @@ This will override the colorscheme generated for that wallpaper and place the ne
 Just click on import and choose a JSON colorscheme, you're good to go, remember on the GUI you have to actually click on save before the import is permanent, this way you can edit without really loosing your original colorscheme.
 
 ## Export a Colorscheme
-You can now easily export a colorscheme via the Command line like this:
+You can now easily export a colorscheme via the command line like this:
 
 ```
 wpg -o <theme-to-export> [<path-to-export-to>]
