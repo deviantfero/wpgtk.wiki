@@ -1,4 +1,3 @@
-- **[General Usage](#genera-usage)**
 - **[Creating Colorschemes](#creating-colorschemes)**
     - [CLI](#cli)
     - [GUI](#gui)
