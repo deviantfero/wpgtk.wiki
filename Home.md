@@ -1,15 +1,15 @@
 Welcome to the `wpgtk` wiki!
 
-<p align="center">
-  <img src="https://i.imgur.com/jQcZTdc.png" alt="wpgtk main screen"/>
-</p>
-
 * [Installation](https://github.com/deviantfero/wpgtk/wiki/Installation)
 * Usage
   * [Colorschemes](https://github.com/deviantfero/wpgtk/wiki/Colorschemes)
   * [Templates](https://github.com/deviantfero/wpgtk/wiki/Templates)
   * [Configuration](https://github.com/deviantfero/wpgtk/wiki/Configuration)
   * [Custom Keywords](https://github.com/deviantfero/wpgtk/wiki/Custom-Keywords)
+
+<p align="center">
+  <img src="https://i.imgur.com/jQcZTdc.png" alt="wpgtk main screen"/>
+</p>
 
 ## General Usage
 
