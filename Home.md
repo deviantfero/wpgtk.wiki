@@ -1,6 +1,8 @@
 Welcome to the `wpgtk` wiki!
 
-![main-screen](https://i.imgur.com/jQcZTdc.png)
+<p align="center">
+  <img src="https://i.imgur.com/jQcZTdc.png" alt="wpgtk main screen"/>
+</p>
 
 * [Installation](https://github.com/deviantfero/wpgtk/wiki/Installation)
 * Usage
