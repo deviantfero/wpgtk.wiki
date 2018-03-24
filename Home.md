@@ -1,5 +1,7 @@
 Welcome to the `wpgtk` wiki!
 
+![main-screen](https://i.imgur.com/jQcZTdc.png)
+
 * [Installation](https://github.com/deviantfero/wpgtk/wiki/Installation)
 * Usage
   * [Colorschemes](https://github.com/deviantfero/wpgtk/wiki/Colorschemes)
@@ -12,8 +14,6 @@ Welcome to the `wpgtk` wiki!
 For almost every action there's two ways to execute it, via CLI and via GUI, both
 ways will be presented in this basic howto's executing just `wpg` will open up the
 GUI.
-
-![main-screen](https://i.imgur.com/jQcZTdc.png)
 
 ```
 usage: wpg [-h] [-s [S [S ...]]] [-r] [-m [M]] [-a [A [A ...]]] [-l]
