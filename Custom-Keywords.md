@@ -32,7 +32,9 @@ You can now place these keywords in any `.base` files surrounded by `<>` and the
 value on the right when the colorscheme is applied, this allows for things like
 unified fonts across various configuration files and other amazing things.
 
-![keyword-tab](https://i.imgur.com/XmmKN61.png)
+<p align="center">
+  <img src="https://i.imgur.com/XmmKN61.png" alt="keyword-tab"/>
+</p>
 
 A tipical base file with custom keywords (in this examples we use the ones defined above)
 will look like this
