@@ -8,6 +8,10 @@
 - **[Edit a Colorscheme](#edit-a-colorscheme)**
     - [CLI](#cli-2)
     - [GUI](#gui-2)
+- **[Import a Colorscheme](#import-a-colorscheme)**
+    - [CLI](#cli-3)
+    - [GUI](#gui-3)
+- **[Export a Colorscheme](#export-a-colorscheme)**
 - **[Restore on Terminals](#restore-on-terminals)**
 - **[Restore on Startup](#restore-on-startup)**
 
@@ -22,21 +26,25 @@ GUI.
 ![main-screen](https://i.imgur.com/jQcZTdc.png)
 
 ```
-usage: wpg [-h] [-s [S [S ...]]] [-r] [-m] [-a [A [A ...]]] [-l] [--version]
-           [-d [D [D ...]]] [-c] [-e [E [E ...]]] [-z [Z [Z ...]]] [-t] [-v]
-           [-x] [-y [Y [Y ...]]]
+usage: wpg [-h] [-s [S [S ...]]] [-r] [-m [M]] [-a [A [A ...]]] [-l]
+           [--version] [-d [D [D ...]]] [-c] [-z [Z [Z ...]]] [-i [I [I ...]]]
+           [-o [O [O ...]]] [-t] [-x] [-y [Y [Y ...]]]
 
 optional arguments:
   -h, --help      show this help message and exit
   -s [S [S ...]]  set the wallpaper and colorscheme, apply changes system-wide
   -r              restore the wallpaper and colorscheme
-  -m              pick a random wallpaper and set it
-  -a [A [A ...]]  add images to the wallpaper folder and generate colorschemes
+  -m [M]          pick a random colorscheme and set it, specify wallpaper to
+                  avoid changing it
+  -a [A [A ...]]  add a wallpaper and generate a colorscheme
   -l              see which wallpapers are available
   --version       print the current version
   -d [D [D ...]]  delete the wallpaper(s) from wallpaper folder
   -c              shows the current wallpaper
   -z [Z [Z ...]]  shuffles the given colorscheme(s)
+  -i [I [I ...]]  import a theme in json format and asign to wallpaper
+                  [wallpaper, json]
+  -o [O [O ...]]  export a theme in json format [wallpaper, json path]
   -t              send color sequences to all terminals VTE true
   -x              add, remove and list templates instead of themes
   -y [Y [Y ...]]  add an existent basefile template [config, basefile]
@@ -102,6 +110,31 @@ Auto-adjust will give you fg and bg colors based on the first 8 colors and shuff
 ![editor](https://i.imgur.com/2Ysk6Yd.png)
 
 Here you can edit your colorscheme at your leisure, nothing is out of reach! make sure you save your colorscheme after you edit, otherwise changes will have no effect whatsoever, adjust the lightness and saturation to achieve other tones of the same color, or choose a random color from the image itself.
+
+## Import a Colorscheme
+You can easily import JSON colorschemes like the ones found in https://terminal.sexy and the ones `pywal` generates and manipulate them in `wpgtk`, this means you can now backup your colorschemes or use pre-established colorschemes, share away!
+
+### CLI
+
+```
+wpg -i <theme-name-to-apply-to> <path to json>
+```
+
+This will override the colorscheme generated for that wallpaper and place the new colors instead.
+
+### GUI
+
+![wpgtk-import](https://i.imgur.com/XgAJ5MC.png)
+
+Just click on import and choose a JSON colorscheme, you're good to go, remember on the GUI you have to actually click on save before the import is permanent, this way you can edit without really loosing your original colorscheme.
+
+## Export a Colorscheme
+You can now easily export a colorscheme via the Command line like this:
+
+```
+wpg -o <theme-to-export> [<path-to-export-to>]
+```
+if no path is provided, the current directory will be used, you can also specify a filename in the path, then the exported json will have that name.
 
 ## Restore on Terminals
 
