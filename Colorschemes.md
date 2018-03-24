@@ -29,7 +29,9 @@ wpg -a ~/path/to/image.jpg
 ```
 
 ### GUI
-![add](https://i.imgur.com/CgHNXgL.png)
+<p align="center">
+  <img src="https://i.imgur.com/CgHNXgL.png" alt="add-theme"/>
+</p>
 
 Click on the add button on the main screen and navigate to your image.
 
@@ -52,7 +54,9 @@ folder, with the names `current.css`, `current.json`, `current.Xres` that repres
 colorscheme in different formats
 
 ### GUI
-![set-theme](https://i.imgur.com/7r3mWs1.png)
+<p align="center">
+  <img src="https://i.imgur.com/7r3mWs1.png" alt="set-theme"/>
+</p>
 
 Select your theme on the first select and click on `Set` button, you can also specify a different
 colorscheme to go with the wallpaper by using the second select.
@@ -67,11 +71,16 @@ wpg -z wallpaper.jpg
 ```
 
 ### GUI
-![colors](https://i.imgur.com/YAbiNTJ.png)
+
+<p align="center">
+  <img src="https://i.imgur.com/YAbiNTJ.png" alt="colors"/>
+</p>
 
 Auto-adjust will give you fg and bg colors based on the first 8 colors and shuffle moves around all colors except the first one and last one (since they're bg and fg), same as the -z flag.
 
-![editor](https://i.imgur.com/2Ysk6Yd.png)
+<p align="center">
+  <img src="https://i.imgur.com/2Ysk6Yd.png" alt="editor"/>
+</p>
 
 Here you can edit your colorscheme at your leisure, nothing is out of reach! make sure you save your colorscheme after you edit, otherwise changes will have no effect whatsoever, adjust the lightness and saturation to achieve other tones of the same color, or choose a random color from the image itself.
 
@@ -88,7 +97,9 @@ This will override the colorscheme generated for that wallpaper and place the ne
 
 ### GUI
 
-![wpgtk-import](https://i.imgur.com/XgAJ5MC.png)
+<p align="center">
+  <img src="https://i.imgur.com/XgAJ5MC.png" alt="import"/>
+</p>
 
 Just click on import and choose a JSON colorscheme, you're good to go, remember on the GUI you have to actually click on save before the import is permanent, this way you can edit without really loosing your original colorscheme.
 
@@ -98,7 +109,7 @@ You can now easily export a colorscheme via the Command line like this:
 ```
 wpg -o <theme-to-export> [<path-to-export-to>]
 ```
-if no path is provided, the current directory will be used, you can also specify a filename in the path, then the exported json will have that name.
+If no path is provided, the current directory will be used, you can also specify a filename in the path, then the exported json will have that name.
 
 ## Restore on Terminals
 
