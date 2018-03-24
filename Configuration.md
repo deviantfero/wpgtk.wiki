@@ -19,4 +19,6 @@ To adjust your settings you can either edit the file directly or use the `Option
 in `wpg` GUI mode, an advantage to doing this is that you can change the settings without
 actually saving theme for a one-time configuration.
 
-![config-tab](https://i.imgur.com/sHgNVgs.png)
+<p align="center">
+  <img src="https://i.imgur.com/sHgNVgs.png" alt="config-tab"/>
+</p>
