@@ -95,6 +95,34 @@ Here you can edit your colorscheme at your leisure, nothing is out of reach! mak
 ## Import a Colorscheme
 You can easily import JSON colorschemes like the ones found in https://terminal.sexy and the ones `pywal` generates and manipulate them in `wpgtk`, this means you can now backup your colorschemes or use pre-established colorschemes, share away!
 
+```json
+// example terminal.sexy format
+{
+  "name": "",
+  "author": "",
+  "color": [
+    "#272822",
+    "#f92672",
+    "#a6e22e",
+    "#f4bf75",
+    "#66d9ef",
+    "#ae81ff",
+    "#a1efe4",
+    "#f8f8f2",
+    "#75715e",
+    "#f92672",
+    "#a6e22e",
+    "#f4bf75",
+    "#66d9ef",
+    "#ae81ff",
+    "#a1efe4",
+    "#f9f8f5"
+  ],
+  "foreground": "#f8f8f2",
+  "background": "#272822"
+}
+```
+
 ### CLI
 
 ```
