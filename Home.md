@@ -7,7 +7,7 @@ Welcome to the `wpgtk` wiki!
 [[Custom Keywords](https://github.com/deviantfero/wpgtk/wiki/Custom-Keywords)]
 
 <p align="center">
-  <img src="https://i.imgur.com/jQcZTdc.png" alt="wpgtk main screen"/>
+  <img src="https://i.imgur.com/UNZDF4c.png" alt="wpgtk main screen"/>
 </p>
 
 ## General Usage
