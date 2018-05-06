@@ -13,7 +13,7 @@ Welcome to the `wpgtk` wiki!
 ## General Usage
 
 For almost every action there's two ways to execute it, via CLI and via GUI, both
-ways will be presented in this basic howto's executing just `wpg` will open up the
+ways will be presented in this basic howto's. Executing just `wpg` will open up the
 GUI.
 
 ```
