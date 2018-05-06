@@ -127,9 +127,16 @@ You can easily import JSON colorschemes like the ones found in https://terminal.
 
 ```
 wpg -i <theme-name-to-apply-to> <path to json>
+wpg -Ti <theme-name-to-apply-to> <pywal-theme>
 ```
 
 This will override the colorscheme generated for that wallpaper and place the new colors instead.
+
+To list available pywal theme's use
+
+```
+wpg --pywal
+```
 
 ### GUI
 
