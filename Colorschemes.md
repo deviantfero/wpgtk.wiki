@@ -14,7 +14,7 @@
 - **[Restore on Terminals](#restore-on-terminals)**
 - **[Restore on Startup](#restore-on-startup)**
 
-## Creating Colorschemes
+# Creating Colorschemes
 This will create the colorschemes according to your wallpaper, but it will not actually
 set your colorscheme, after this your new colorscheme will be named the same as your image
 which in the example case is `image.jpg`.
@@ -25,7 +25,7 @@ and `sample` will hold the image preview for the colors.
 
 ### CLI
 ```
-wpg -a ~/path/to/image.jpg
+$ wpg -a ~/path/to/image.jpg
 ```
 
 ### GUI
@@ -36,14 +36,15 @@ wpg -a ~/path/to/image.jpg
 Click on the add button on the main screen and navigate to your image.
 
 
-## Set a Colorscheme
+# Set a Colorscheme
 To actually set a theme created on the previoius step you need to do the following,
 this is the step where all your templates get parsed and the colorscheme gets applied
-to them.
+to them, you can also pass the -n flag to avoid setting the wallpaper.
 
 ### CLI
-```
-wpg -s wallpaper.jpg [colorscheme.jpg]
+```sh
+$ wpg -s wallpaper.jpg [colorscheme.jpg] # or
+$ wpg -ns colorscheme.jpg
 ```
 
 The second argument is just in case you want to combine a wallpaper with another colorscheme
@@ -57,8 +58,9 @@ Using the command line you can also choose to use a random wallpaper and colorsc
 just want a random colorscheme, either way, you can do this easily, just specify a wallpaper if you
 only want to get a random colorscheme.
 
-```
-wpg -m [wallpaper]
+```sh
+$ wpg -m # or
+$ wpg -nm
 ```
 
 ### GUI
@@ -69,22 +71,37 @@ wpg -m [wallpaper]
 Select your theme on the first select and click on `Set` button, you can also specify a different
 colorscheme to go with the wallpaper by using the second select.
 
-## Edit a Colorscheme
+# Edit a Colorscheme
 ### CLI
-There's not much you can do in this case via the CLI, the GUI is way more flexible in this aspect, 
-still you can `shuffle` the colorscheme if you don't like where the current colors are.
+You can do a few things to edit your colorschemes from the command line, I will try to illustrate in the code section several use cases and what they do.
 
+```sh
+$ wpg -z wallpaper.jpg # shuffles the positions of the colors in your colorscheme
+$ wpg --sat wallpaper.jpg 0.1 # increases the saturation of all colors by 0.1
+$ wpg --brt wallpaper.jpg 100 # increases the brightness of all colors by 100
+$ wpg -A wallpaper.jpg # gives you a distinct foreground and background
 ```
-wpg -z wallpaper.jpg
+You can do pretty interesting things by chaining `wpgtk` actions in the shell, for example:
+
+```sh
+# This adds 0.1 saturation to your colorscheme and
+# then it gets re-applied
+$ wpg --sat $(wpg -c) 0.1 && wpg -s $(wpg -c)
+
+# This gives you the 'light' version of the theme you're
+# using.
+$ wpg -LA $(wpg -c) && wpg -s $(wpg -c)
 ```
 
 ### GUI
 
 <p align="center">
-  <img src="https://i.imgur.com/YAbiNTJ.png" alt="colors"/>
+  <img src="https://i.imgur.com/4TtyT8Q.png" alt="colors"/>
 </p>
 
 Auto-adjust will give you fg and bg colors based on the first 8 colors and shuffle moves around all colors except the first one and last one (since they're bg and fg), same as the -z flag.
+
+You can also auto-adjust your colorscheme, which will give you more distinct foreground and background colors for your terminals, you can perform this action from console with the -A flag.
 
 <p align="center">
   <img src="https://i.imgur.com/2Ysk6Yd.png" alt="editor"/>
@@ -92,7 +109,7 @@ Auto-adjust will give you fg and bg colors based on the first 8 colors and shuff
 
 Here you can edit your colorscheme at your leisure, nothing is out of reach! make sure you save your colorscheme after you edit, otherwise changes will have no effect whatsoever, adjust the lightness and saturation to achieve other tones of the same color, or choose a random color from the image itself.
 
-## Import a Colorscheme
+# Import a Colorscheme
 You can easily import JSON colorschemes like the ones found in https://terminal.sexy and the ones `pywal` generates and manipulate them in `wpgtk`, this means you can now backup your colorschemes or use pre-established colorschemes, share away!
 
 ```json
@@ -126,8 +143,8 @@ You can easily import JSON colorschemes like the ones found in https://terminal.
 ### CLI
 
 ```
-wpg -i <theme-name-to-apply-to> <path to json>
-wpg -Ti <theme-name-to-apply-to> <pywal-theme>
+$ wpg -i <theme-name-to-apply-to> <path to json>
+$ wpg -Ti <theme-name-to-apply-to> <pywal-theme>
 ```
 
 This will override the colorscheme generated for that wallpaper and place the new colors instead.
@@ -135,7 +152,7 @@ This will override the colorscheme generated for that wallpaper and place the ne
 To list available pywal theme's use
 
 ```
-wpg --pywal
+$ wpg --pywal
 ```
 
 ### GUI
@@ -150,7 +167,7 @@ Just click on import and choose a JSON colorscheme, you're good to go, remember 
 You can now easily export a colorscheme via the command line like this:
 
 ```
-wpg -o <theme-to-export> [<path-to-export-to>]
+$ wpg -o <theme-to-export> [<path-to-export-to>]
 ```
 If no path is provided, the current directory will be used, you can also specify a filename in the path, then the exported json will have that name.
 
@@ -161,7 +178,6 @@ If you have a terminal that doesn't use Xresources to load their colors, you nee
 
 ```
 (cat $HOME/.config/wpg/sequences &)
-# or (wpg -t &) (it's way slower)
 ```
 
 ## Restore on Startup
