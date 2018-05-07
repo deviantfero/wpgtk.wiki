@@ -11,6 +11,7 @@
     - [CLI](#cli-3)
     - [GUI](#gui-3)
 - **[Export a Colorscheme](#export-a-colorscheme)**
+- **[Pywal Themes](#pywal-themes)**
 - **[Restore on Terminals](#restore-on-terminals)**
 - **[Restore on Startup](#restore-on-startup)**
 
