@@ -103,6 +103,8 @@ Auto-adjust will give you fg and bg colors based on the first 8 colors and shuff
 
 You can also auto-adjust your colorscheme, which will give you more distinct foreground and background colors for your terminals, you can perform this action from console with the -A flag.
 
+You can also add and substract either saturation or brightness from all the colors at once, be careful though, if you take out to much saturation the colors will be lost, luckily you can preview the results!
+
 <p align="center">
   <img src="https://i.imgur.com/2Ysk6Yd.png" alt="editor"/>
 </p>
@@ -144,16 +146,9 @@ You can easily import JSON colorschemes like the ones found in https://terminal.
 
 ```
 $ wpg -i <theme-name-to-apply-to> <path to json>
-$ wpg -Ti <theme-name-to-apply-to> <pywal-theme>
 ```
 
 This will override the colorscheme generated for that wallpaper and place the new colors instead.
-
-To list available pywal theme's use
-
-```
-$ wpg --pywal
-```
 
 ### GUI
 
@@ -179,6 +174,16 @@ If you have a terminal that doesn't use Xresources to load their colors, you nee
 ```
 (cat $HOME/.config/wpg/sequences &)
 ```
+
+## Pywal Themes
+
+There are two ways to apply pywal's included themes
+
+```sh
+$ wpg -Ti <wallpaper> <pywal theme> # or
+$ wpg --pywal <pywal theme>
+```
+The `-Ti` flag will only override the indicated colorscheme without applying immediately, while the `--pywal` flag will replace and apply the current theme, if `--pywal` is used without arguments, it will simply display a list of available pywal themes.
 
 ## Restore on Startup
 
