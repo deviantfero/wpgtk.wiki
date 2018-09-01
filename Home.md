@@ -21,7 +21,7 @@ usage: wpg [-h] [-a A [A ...]] [-d D [D ...]] [-s S [S ...]] [-m] [-l] [-n]
            [-r] [--version] [-c] [-L] [-T] [-t] [-x] [-z Z [Z ...]]
            [-A A [A ...]] [-i I I] [-o O [O ...]] [-y Y [Y ...]]
            [--sat SAT SAT] [--brt BRT BRT] [--backend [BACKEND]]
-           [--pywal [PYWAL]]
+           [--alpha ALPHA] [--pywal [PYWAL]]
 
 optional arguments:
   -h, --help           show this help message and exit
@@ -50,6 +50,7 @@ optional arguments:
   --brt BRT BRT        add or substract the brightness of a colorscheme
                        [colorscheme, brt] (0, 255)
   --backend [BACKEND]  select a temporary backend
+  --alpha ALPHA        set a one time alpha value
   --pywal [PYWAL]      list included pywal themes or replace your current
                        colorscheme with a selection of your own
 ```
