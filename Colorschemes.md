@@ -11,7 +11,7 @@
     - [CLI](#cli-3)
     - [GUI](#gui-3)
 - **[Export a Colorscheme](#export-a-colorscheme)**
-- **[Pywal Themes](#pywal-themes)**
+- **[Pywal's Preset Themes](#pywal-themes)**
 - **[Restore on Terminals](#restore-on-terminals)**
 - **[Restore on Startup](#restore-on-startup)**
 
@@ -176,7 +176,7 @@ If you have a terminal that doesn't use Xresources to load their colors, you nee
 (cat $HOME/.config/wpg/sequences &)
 ```
 
-## Pywal's preset themes
+## Pywal's Preset themes
 
 There are two ways to apply preset themes
 
