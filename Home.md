@@ -17,9 +17,9 @@ ways will be presented in this basic howto's. Executing just `wpg` will open up 
 GUI.
 
 ```
-usage: wpg [-h] [--version] [-a A [A ...]] [-d D [D ...]] [-s S [S ...]] [-m]
-           [-l] [-t] [-n] [-r] [-c] [-L] [--theme [THEME]] [-T] [-z Z [Z ...]]
-           [-A A [A ...]] [-i I I] [-o O [O ...]] [-R R [R ...]]
+usage: wpg [-h] [--version] [-a A [A ...]] [-d D [D ...]] [-t] [-s S [S ...]]
+           [-l] [-n] [-m] [-c] [-z Z [Z ...]] [-A A [A ...]] [-r] [-L]
+           [--theme [THEME]] [-T] [-i I I] [-o O [O ...]] [-R R [R ...]]
            [--link LINK LINK] [--sat SAT SAT] [--brt BRT BRT]
            [--backend [BACKEND]] [--alpha ALPHA] [--preview]
            [--update UPDATE [UPDATE ...]]
@@ -29,25 +29,25 @@ optional arguments:
   --version             print the current version
   -a A [A ...]          add a wallpaper and generate a colorscheme
   -d D [D ...]          delete the wallpaper(s) from wallpaper folder
-  -s S [S ...]          set the wallpaper and/or colorscheme
-  -m                    pick a random wallpaper/colorscheme
-  -l                    see which wallpapers are available
   -t                    add, remove and list templates instead of themes
+  -s S [S ...]          set the wallpaper and/or colorscheme
+  -l                    see which wallpapers are available
   -n                    avoid setting a wallpaper
-  -r                    restore the wallpaper and colorscheme
+  -m                    pick a random wallpaper/colorscheme
   -c                    shows the current wallpaper
+  -z Z [Z ...]          shuffles the given colorscheme(s)
+  -A A [A ...]          auto-adjusts the given colorscheme(s)
+  -r                    restore the wallpaper and colorscheme
   -L, --light           temporarily enable light themes
   --theme [THEME]       list included pywal themes or replace your current
                         colorscheme with a selection of your own
   -T                    assign a pywal theme to specific wallpaper instead of
                         a json file
-  -z Z [Z ...]          shuffles the given colorscheme(s)
-  -A A [A ...]          auto-adjusts the given colorscheme(s)
   -i I I                import a theme in json format and asign to wallpaper
                         [wallpaper, json]
   -o O [O ...]          export a theme in json format [wallpaper, json]
   -R R [R ...]          reset template(s) to their original colors
-  --link LINK LINK      link config file to template backup [config, .base]
+  --link LINK LINK      link config file to template backup [.base, config]
   --sat SAT SAT         add or substract the saturation of a colorscheme
                         [colorscheme, sat] (0, 1)
   --brt BRT BRT         add or substract the brightness of a colorscheme
