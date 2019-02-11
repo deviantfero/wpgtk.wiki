@@ -116,6 +116,8 @@ wpg --update /path/to/basefile.base   # for one file
 wpg --update /path/to/multiple/*.base # for multiple files
 ```
 
-This will replace the braces with double braces to escape them, and then change the old keyword system by the new one, please **_BEWARE_**: this will not update your own custom keywords, please surround them with `{}` instead of `<>` yourself.
+This will replace the braces with double braces to escape them, and then change the old keyword system by the new one.
+
+**_BEWARE_**: this will not update your own custom keywords, please surround them with `{}` instead of `<>` yourself.
 
 If you have any default template I recommend just re-installing it via `wpg-install.sh`.
