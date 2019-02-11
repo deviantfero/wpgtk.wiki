@@ -17,40 +17,44 @@ ways will be presented in this basic howto's. Executing just `wpg` will open up 
 GUI.
 
 ```
-usage: wpg [-h] [-a A [A ...]] [-d D [D ...]] [-s S [S ...]] [-m] [-l] [-n]
-           [-r] [--version] [-c] [-L] [-T] [-t] [-x] [-z Z [Z ...]]
-           [-A A [A ...]] [-i I I] [-o O [O ...]] [-y Y [Y ...]]
-           [--sat SAT SAT] [--brt BRT BRT] [--backend [BACKEND]]
-           [--alpha ALPHA] [--pywal [PYWAL]]
+usage: wpg [-h] [--version] [-a A [A ...]] [-d D [D ...]] [-s S [S ...]] [-m]
+           [-l] [-t] [-n] [-r] [-c] [-L] [--theme [THEME]] [-T] [-z Z [Z ...]]
+           [-A A [A ...]] [-i I I] [-o O [O ...]] [-R R [R ...]]
+           [--link LINK LINK] [--sat SAT SAT] [--brt BRT BRT]
+           [--backend [BACKEND]] [--alpha ALPHA] [--preview]
+           [--update_template UPDATE_TEMPLATE [UPDATE_TEMPLATE ...]]
 
 optional arguments:
-  -h, --help           show this help message and exit
-  -a A [A ...]         add a wallpaper and generate a colorscheme
-  -d D [D ...]         delete the wallpaper(s) from wallpaper folder
-  -s S [S ...]         set the wallpaper and/or colorscheme
-  -m                   pick a random wallpaper/colorscheme
-  -l                   see which wallpapers are available
-  -n                   don't change wallpaper
-  -r                   restore the wallpaper and colorscheme
-  --version            print the current version
-  -c                   shows the current wallpaper
-  -L, --light          temporarily enable light themes
-  -T                   assign a pywal theme to specific wallpaper instead of a
-                       json file
-  -t                   send color sequences to all terminals (deprecated)
-  -x                   add, remove and list templates instead of themes
-  -z Z [Z ...]         shuffles the given colorscheme(s)
-  -A A [A ...]         auto-adjusts the given colorscheme(s)
-  -i I I               import a theme in json format and asign to wallpaper
-                       [wallpaper, json]
-  -o O [O ...]         export a theme in json format [wallpaper, json]
-  -y Y [Y ...]         link config file to template backup[config, basefile]
-  --sat SAT SAT        add or substract the saturation of a colorscheme
-                       [colorscheme, sat] (0, 1)
-  --brt BRT BRT        add or substract the brightness of a colorscheme
-                       [colorscheme, brt] (0, 255)
-  --backend [BACKEND]  select a temporary backend
-  --alpha ALPHA        set a one time alpha value
-  --pywal [PYWAL]      list included pywal themes or replace your current
-                       colorscheme with a selection of your own
+  -h, --help            show this help message and exit
+  --version             print the current version
+  -a A [A ...]          add a wallpaper and generate a colorscheme
+  -d D [D ...]          delete the wallpaper(s) from wallpaper folder
+  -s S [S ...]          set the wallpaper and/or colorscheme
+  -m                    pick a random wallpaper/colorscheme
+  -l                    see which wallpapers are available
+  -t                    add, remove and list templates instead of themes
+  -n                    avoid setting a wallpaper
+  -r                    restore the wallpaper and colorscheme
+  -c                    shows the current wallpaper
+  -L, --light           temporarily enable light themes
+  --theme [THEME]       list included pywal themes or replace your current
+                        colorscheme with a selection of your own
+  -T                    assign a pywal theme to specific wallpaper instead of
+                        a json file
+  -z Z [Z ...]          shuffles the given colorscheme(s)
+  -A A [A ...]          auto-adjusts the given colorscheme(s)
+  -i I I                import a theme in json format and asign to wallpaper
+                        [wallpaper, json]
+  -o O [O ...]          export a theme in json format [wallpaper, json]
+  -R R [R ...]          reset template(s) to their original colors
+  --link LINK LINK      link config file to template backup [config, .base]
+  --sat SAT SAT         add or substract the saturation of a colorscheme
+                        [colorscheme, sat] (0, 1)
+  --brt BRT BRT         add or substract the brightness of a colorscheme
+                        [colorscheme, brt] (0, 255)
+  --backend [BACKEND]   select a temporary backend
+  --alpha ALPHA         set a one time alpha value
+  --preview             preview your current colorscheme
+  --update_template UPDATE_TEMPLATE [UPDATE_TEMPLATE ...]
+                        update template(s) of your choice to the new format
 ```
