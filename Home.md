@@ -22,7 +22,7 @@ usage: wpg [-h] [--version] [-a A [A ...]] [-d D [D ...]] [-s S [S ...]] [-m]
            [-A A [A ...]] [-i I I] [-o O [O ...]] [-R R [R ...]]
            [--link LINK LINK] [--sat SAT SAT] [--brt BRT BRT]
            [--backend [BACKEND]] [--alpha ALPHA] [--preview]
-           [--update_template UPDATE_TEMPLATE [UPDATE_TEMPLATE ...]]
+           [--update UPDATE [UPDATE ...]]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -55,6 +55,6 @@ optional arguments:
   --backend [BACKEND]   select a temporary backend
   --alpha ALPHA         set a one time alpha value
   --preview             preview your current colorscheme
-  --update_template UPDATE_TEMPLATE [UPDATE_TEMPLATE ...]
+  --update UPDATE [UPDATE ...]
                         update template(s) of your choice to the new format
 ```
