@@ -106,7 +106,7 @@ when adding that keyword, use a format that is ignored by that configuration or 
 
 ## Update a Template
 
-**_WARNING_**: don't run this on already updated files, or files that are not templates, this will change the content of the files.
+**_WARNING_**: don't run this on already updated files, or files that are not templates, this will change the content of the files, this flag will ignore files that don't end with `.base`.
 
 If you're coming from a version below `6.0.0`, you might want to upgrade your custom templates to the new
 format, you can do so via the flag `--update`, this flag supports blobs so you can update multiple templates at once, you can use it like this:
