@@ -176,15 +176,15 @@ If you have a terminal that doesn't use Xresources to load their colors, you nee
 (cat $HOME/.config/wpg/sequences &)
 ```
 
-## Pywal Themes
+## Pywal's preset themes
 
-There are two ways to apply pywal's included themes
+There are two ways to apply preset themes
 
 ```sh
-$ wpg -Ti <wallpaper> <pywal theme> # or
-$ wpg --pywal <pywal theme>
+$ wpg -Ti <wallpaper> <preset theme> # or
+$ wpg --theme <preset theme>
 ```
-The `-Ti` flag will only override the indicated colorscheme without applying immediately, while the `--pywal` flag will replace and apply the current theme, if `--pywal` is used without arguments, it will simply display a list of available pywal themes.
+The `-Ti` flag will only override the indicated colorscheme without applying immediately, while the `--theme` flag will replace and apply the current theme, if `--theme` is used without arguments, it will simply display a list of available preset themes.
 
 ## Restore on Startup
 
