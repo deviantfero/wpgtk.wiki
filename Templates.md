@@ -14,7 +14,7 @@
 
 ## What are Templates
 
-In `wpgtk` templates are textfiles with `.base` extension which gets read
+In `wpgtk` templates are text files with `.base` extension which gets read
 parsed and has special keywords in it replaced, then copied over to a file
 that is sym-linked to the original config file, this way it is ensured that
 the original file only receives already processed information and is updated 
@@ -23,12 +23,11 @@ on the fly, the base files created are stored under `$HOME/.config/wpg/templates
 A tipical template will look like this `rofi.base`
 
 ```
-rofi.columns:                        1
-rofi.font:                           roboto mono 10
-rofi.color-normal:                   #<COLOR0>, #<COLOR15>, #<COLOR0>, #<COLORACT>, #<COLOR15>
-rofi.color-urgent:                   #<COLOR0>, #d6b48d, #22231D, #d6b48d, #<COLOR15>
-rofi.color-active:                   #<COLOR0>, #<COLOR14>, #<COLOR0>, #<COLOR14>, #<COLOR0>
-rofi.color-window:                   #<COLOR0>, #<COLORACT>, #<COLORIN>
+rofi.font:                           go mono 10
+rofi.color-normal:                   {color0}, {color15}, {color0}, {active}, {color15}
+rofi.color-urgent:                   {color0}, #d6b48d, #22231D, #d6b48d, {color15}
+rofi.color-active:                   {color0}, {color14}, {color0}, {color14}, {color0}
+rofi.color-window:                   {color0}, {active}, {inactive}
 ```
 
 You can install a set of default templates with a script included with `wpgtk`
@@ -40,13 +39,13 @@ Here are the default keywords included with `wpgtk`, these might change with
 the passage of time.
 
 ```
-<COLOR0>
-<COLOR1>
-<COLOR2>
+{color0}
+{color1}
+{color2}
 ...
-<COLOR15>   # all the way up to <COLOR15>
-<COLORACT>  # for active color
-<COLORIN>   # for inactive color
+{color15}   # all the way up to {COLOR15}
+{active}	# for active color
+{inactive}  # for inactive color
 ```
 
 ## Adding a Template
@@ -60,7 +59,7 @@ for `wpgtk` to replace.
 ### CLI
 
 ```
-wpg -xa ./path/to/file
+wpg -ta ./path/to/file
 ```
 
 ### GUI
@@ -73,13 +72,13 @@ Using the `Add` button under the Templates tab
 
 This will remove the `.base` file from your `templates` folder, it will not
 restore your backup, you'll have to do that yourself if you wish to, the config
-file that remains will have the latest colorscheme applied.
+file that remains will have the latest color-scheme applied.
 
 ### CLI
 ```
-wpg -xd basefilename.base
+wpg -td basefilename.base
 # you can get a list of these names with
-wpg -xl
+wpg -tl
 ```
 
 ### GUI
@@ -95,12 +94,12 @@ you are probably gonna want them back without going through the hassle of re-add
 so here's an easy way to re-attach this base files to their respective configuration files
 
 ```
-wpg -y ./path/to/config ./path/to/basefile.base
+wpg --link ./path/to/basefile.base ./path/to/config
 ```
 
 ## Ignore a Template
 
-If you don't want to delete a template but don't want to apply a new colorscheme to it
-simply add a coment in the first line of the `.base` that says `wpgtk-ignore`, this way
-the template remains in your added templates but is ignored in each colorscheme change,
+If you don't want to delete a template but don't want to apply a new color-scheme to it
+simply add a comment in the first line of the `.base` that says `wpgtk-ignore`, this way
+the template remains in your added templates but is ignored in each color-scheme change,
 when adding that keyword, use a format that is ignored by that configuration or text file.
