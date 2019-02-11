@@ -4,22 +4,15 @@ this custom keywords take precedence over `wpgtk`'s default keywords
 so if there's any one keyword you want to override, here's how:
 
 
-```
-[wpgtk]
-openbox = true
-gtk = true
-active = 0
-tint2 = true
-light_theme = false
-editor = urxvt -e vim
-execute_cmd = false
-command = urxvt -e echo hi
+```python
+# ...
+# ...
 
 [keywords]
-COLORCUSTOM = myvalue
+custom = #fdfdfd
 font01 = Times new Roman
 font02 = Comic Sans
-COLORIN = <COLOR9> # let's pretend I don't like the inactive color
+inactive = {color9} # let's pretend I don't like the inactive color
 ```
 
 
