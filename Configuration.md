@@ -24,5 +24,5 @@ in `wpg` GUI mode, an advantage to doing this is that you can change the setting
 actually saving theme for a one-time configuration.
 
 <p align="center">
-  <img src="https://i.imgur.com/MwoWhEp.png" alt="config-tab"/>
+  <img src="https://i.imgur.com/rcYOlp8.png" alt="config-tab"/>
 </p>
