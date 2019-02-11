@@ -106,12 +106,14 @@ when adding that keyword, use a format that is ignored by that configuration or 
 
 ## Update a Template
 
+**_WARNING_**: don't run this on already updated files, or files that are not templates, this will change the content of the files.
+
 If you're coming from a version below `6.0.0`, you might want to upgrade your custom templates to the new
 format, you can do so via the flag `--update`, this flag supports blobs so you can update multiple templates at once, you can use it like this:
 
 ```sh
-wpg --update /path/to/basefile.base
-wpg --update /path/to/multiple/*.base
+wpg --update /path/to/basefile.base   # for one file
+wpg --update /path/to/multiple/*.base # for multiple files
 ```
 
 This will replace the braces with double braces to escape them, and then change the old keyword system by the new one, please **_BEWARE_**: this will not update your own custom keywords, please surround them with `{}` instead of `<>` yourself.
