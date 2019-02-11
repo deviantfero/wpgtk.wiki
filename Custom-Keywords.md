@@ -22,7 +22,7 @@ doing this in the GUI is that you can actually add keywords without saving so th
 they're one use only.
 
 You can now place these keywords in any `.base` files surrounded by `{}` and they will be replaced by the
-value on the right when the colorscheme is applied, this allows for things like
+value on the right when the color-scheme is applied, this allows for things like
 unified fonts across various configuration files and other amazing things.
 
 <p align="center">
