@@ -35,12 +35,23 @@ just follow this [steps](https://github.com/deviantfero/wpgtk/wiki/Installation#
 
 ## Default Keywords
 
-Here are the default keywords included with `wpgtk`, from version `6.0.0` onwards there are some breaking changes these from the fact that the template format will change, I provide an example below:
+Here are the default keywords included with `wpgtk`:
 
 ```
-#<COLOR8> becomes {color8}
-#<COLORACT> becomes {active}
-#<COLORIN> becomes {inactive}
+{color0}
+{color1}
+...
+{color15}
+{active}
+{inactive}
+```
+
+From version `6.0.0` onwards there are some breaking changes these from the fact that the template format will change, I provide an example below:
+
+```
+#<COLOR8>   became {color8}
+#<COLORACT> became {active}
+#<COLORIN>  became {inactive}
 
 if you have normal braces {{
    you will need to escape them like this
