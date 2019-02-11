@@ -35,17 +35,23 @@ just follow this [steps](https://github.com/deviantfero/wpgtk/wiki/Installation#
 
 ## Default Keywords
 
-Here are the default keywords included with `wpgtk`, these might change with
-the passage of time.
+Here are the default keywords included with `wpgtk`, from version `6.0.0` onwards there are some breaking changes these from the fact that the template format will change, I provide an example below:
 
 ```
-{color0}
-{color1}
-{color2}
-...
-{color15}   # all the way up to {COLOR15}
-{active}	# for active color
-{inactive}  # for inactive color
+#<COLOR8> becomes {color8}
+#<COLORACT> becomes {active}
+#<COLORIN> becomes {inactive}
+
+if you have normal braces {{
+   you will need to escape them like this
+}}
+
+but this means you can do things like: 
+{color8}                -> #ffffff
+{color8.octal}          -> #77777777
+{active.rgb}            -> 255, 255, 255
+{userdefinedcolor.rgb}  -> 0, 0, 0
+#BA{color8.strip}       -> #BAffffff
 ```
 
 ## Adding a Template
