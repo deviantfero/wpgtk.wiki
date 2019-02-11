@@ -103,3 +103,17 @@ If you don't want to delete a template but don't want to apply a new color-schem
 simply add a comment in the first line of the `.base` that says `wpgtk-ignore`, this way
 the template remains in your added templates but is ignored in each color-scheme change,
 when adding that keyword, use a format that is ignored by that configuration or text file.
+
+## Update a Template
+
+If you're coming from a version below `6.0.0`, you might want to upgrade your custom templates to the new
+format, you can do so via the flag `--update`, this flag supports blobs so you can update multiple templates at once, you can use it like this:
+
+```sh
+wpg --update /path/to/basefile.base
+wpg --update /path/to/multiple/*.base
+```
+
+This will replace the braces with double braces to escape them, and then change the old keyword system by the new one, please **_BEWARE_**: this will not update your own custom keywords, please surround them with `{}` instead of `<>` yourself.
+
+If you have any default template I recommend just re-installing it via `wpg-install.sh`.
