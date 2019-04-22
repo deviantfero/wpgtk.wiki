@@ -17,9 +17,9 @@
 * python-gobject
 * python-imaging
 * Pillow (python)
-* xsltproc
 * pywal (depends on imagemagick)
 * xsettingsd (optional, live GTK+ reload)
+* gtk-engine-murrine (optional, better looking GTK+ theme)
 
 ## Installation
 
