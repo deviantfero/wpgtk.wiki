@@ -6,7 +6,7 @@ the `keywords` section is explained [here](https://github.com/deviantfero/wpgtk/
 set_wallpaper = true # set wallpaper or not in each color-scheme change
 gtk = true           # live reload GTK+ or not
 active = 0           # color to use as "active" and "inactive" shades
-light_theme = false  # weather to use a light theme or not
+light_theme = false  # whether to use a light theme or not
 editor = gvim        # editor to use on templates
 execute_cmd = false  # execute command after applying theme
 command = urxvt -e echo hi # command to execute 
