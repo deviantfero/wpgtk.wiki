@@ -189,4 +189,4 @@ The `-Ti` flag will only override the indicated colorscheme without applying imm
 ## Restore on Startup
 
 In order to restore the colorscheme applied at startup, `wpg` creates a small script that you can
-execute in your startup scripts, it is located under `$HOME/.config/wpg/wp-init.sh`.
+execute in your startup scripts, it is located under `$HOME/.config/wpg/wp_init.sh`.
