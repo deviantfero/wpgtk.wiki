@@ -29,8 +29,8 @@ unified fonts across various configuration files and other amazing things.
   <img src="https://i.imgur.com/XmmKN61.png" alt="keyword-tab"/>
 </p>
 
-A tipical base file with custom keywords (in this examples we use the ones defined above)
-will look like this
+A typical base file with custom keywords (in this example we use the ones defined above)
+will look like this:
 
 ```
 background-color: {custom}
