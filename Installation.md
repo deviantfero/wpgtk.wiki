@@ -28,7 +28,14 @@
 sudo pip3 install wpgtk
 ```
 ### Official Packages
-Available via the `wpgtk-git` package via the AUR.
+
+For an up to date list of available releases in all repositories, check [repology.](https://repology.org/project/wpgtk/versions)
+
+| OS        | Package           | 
+| ------------- |:-------------:| 
+| Arch Linux    | `wpgtk-git` via the AUR |
+| Void Linux   | `wpgtk` |
+| NixOS    | `wpgtk`, check the [wiki](https://nixos.wiki/wiki/Wpgtk) |
 
 ### Git
 ```
