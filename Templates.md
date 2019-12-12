@@ -14,13 +14,13 @@
 
 ## What are Templates
 
-In `wpgtk` templates are text files with `.base` extension which get read,
+In `wpgtk` templates are text files with `.base` extensions which get read,
 parsed and have special keywords in them replaced, then copied over to a file
 that is symlinked to the original config files, this way it is ensured that
 the original files only receive already processed information and are updated 
 on the fly, the base files created are stored under `$HOME/.config/wpg/templates`.
 
-A tipical template will look like this `rofi.base`
+A typical template will look like this `rofi.base`
 
 ```
 rofi.font:                           go mono 10
