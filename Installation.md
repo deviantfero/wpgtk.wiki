@@ -15,7 +15,6 @@
 * python 3.5+
 * feh, or any other wallpaper setting software (optional)
 * python-gobject
-* python-imaging
 * Pillow (python)
 * pywal (depends on imagemagick)
 * xsettingsd (optional, live GTK+ reload)
