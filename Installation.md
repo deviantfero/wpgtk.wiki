@@ -30,12 +30,14 @@ sudo pip3 install wpgtk
 
 For an up to date list of available releases in all repositories, check [repology.](https://repology.org/project/wpgtk/versions)
 
-| OS        | Package           | 
-| ------------- |:-------------:| 
-| Arch Linux    | `wpgtk-git` (unstable) via the AUR |
-| Arch Linux    | `wpgtk` (stable) via the AUR |
-| Void Linux   | `wpgtk` |
-| NixOS    | `wpgtk`, check the [wiki](https://nixos.wiki/wiki/Wpgtk) |
+
+| OS            | Package                                                  |
+| ------------- | -------------                                            |
+| Arch Linux    | `wpgtk-git`  via the AUR                                 |
+| Arch Linux    | `wpgtk`  via the AUR                                     |
+| Void Linux    | `wpgtk`                                                  |
+| NixOS         | `wpgtk`, check the [wiki](https://nixos.wiki/wiki/Wpgtk) |
+
 
 ### Git
 ```
