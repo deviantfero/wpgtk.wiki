@@ -32,7 +32,8 @@ For an up to date list of available releases in all repositories, check [repolog
 
 | OS        | Package           | 
 | ------------- |:-------------:| 
-| Arch Linux    | `wpgtk-git` via the AUR |
+| Arch Linux    | `wpgtk-git` (unstable) via the AUR |
+| Arch Linux    | `wpgtk` (stable) via the AUR |
 | Void Linux   | `wpgtk` |
 | NixOS    | `wpgtk`, check the [wiki](https://nixos.wiki/wiki/Wpgtk) |
 
