@@ -5,14 +5,17 @@ so if there is any one keyword you want to override, here's how:
 
 
 ```python
-# ...
-# ...
-
 [default]
 custom = #fdfdfd
 font01 = Times new Roman
 font02 = Comic Sans
 inactive = {color9} # let's pretend I don't like the inactive color
+
+[custom-name]
+custom = #000000
+font01 = Font Awesome
+font02 = Sf Pro
+inactive = {color7}
 ```
 
 
@@ -28,6 +31,8 @@ unified fonts across various configuration files and other amazing things.
 <p align="center">
   <img src="https://i.imgur.com/9C0J1qZ.png" alt="keyword-tab"/>
 </p>
+
+Notice the existence of various categories inside the `keywords.conf` file, this means you can easily switch between various definitions of keywords by just setting which one of those to use using the dropdown in the GTK UI
 
 A typical base file with custom keywords (in this example we use the ones defined above)
 will look like this:
