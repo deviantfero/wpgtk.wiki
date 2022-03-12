@@ -1,7 +1,4 @@
-This feature allows a user to define their own keywords to replace in
-their `.base` files, updating the `$HOME/.config/wpg/keywords.conf` file
-these custom keywords take precedence over `wpgtk`'s default keywords
-so if there is any one keyword you want to override, here's how:
+This feature allows a user to define their own keywords to replace in their `.base` files, updating the `$HOME/.config/wpg/keywords.conf` file these custom keywords take precedence over `wpgtk`'s default keywords so if there is any one keyword you want to override, here's how:
 
 
 ```python
@@ -19,20 +16,15 @@ inactive = {color7}
 ```
 
 
-Now, to add new keywords you can do it via the config file as pictured above, or
-via the GUI, in the `Keywords` tab, again as with configuration an advantage of 
-doing this in the GUI is that you can actually add keywords without saving so that
-they're one use only.
+Now, to add new keywords you can do it via the config file as pictured above, or via the GUI, in the `Keywords` tab
 
-You can now place these keywords in any `.base` files surrounded by `{}` and they will be replaced by the
-value on the right when the color-scheme is applied, this allows for things like
-unified fonts across various configuration files and other amazing things.
+Notice the existence of various categories inside the `keywords.conf` file, this means you can easily switch between various definitions of keywords by just setting which one of those to use using the dropdown in the GUI
+
+You can now place these keywords in any `.base` files surrounded by `{}` and they will be replaced by the value on the right when the color-scheme is applied, this allows for things like unified fonts across various configuration files and other amazing things.
 
 <p align="center">
   <img src="https://i.imgur.com/9C0J1qZ.png" alt="keyword-tab"/>
 </p>
-
-Notice the existence of various categories inside the `keywords.conf` file, this means you can easily switch between various definitions of keywords by just setting which one of those to use using the dropdown in the GTK UI
 
 A typical base file with custom keywords (in this example we use the ones defined above)
 will look like this:
