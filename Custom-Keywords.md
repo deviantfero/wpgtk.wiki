@@ -1,14 +1,14 @@
 This feature allows a user to define their own keywords to replace in
-their `.base` files, in your configuration file under `$HOME/.config/wpg/wpg.conf`
-this custom keywords take precedence over `wpgtk`'s default keywords
-so if there's any one keyword you want to override, here's how:
+their `.base` files, updating the `$HOME/.config/wpg/keywords.conf` file
+these custom keywords take precedence over `wpgtk`'s default keywords
+so if there is any one keyword you want to override, here's how:
 
 
 ```python
 # ...
 # ...
 
-[keywords]
+[default]
 custom = #fdfdfd
 font01 = Times new Roman
 font02 = Comic Sans
@@ -26,7 +26,7 @@ value on the right when the color-scheme is applied, this allows for things like
 unified fonts across various configuration files and other amazing things.
 
 <p align="center">
-  <img src="https://i.imgur.com/XmmKN61.png" alt="keyword-tab"/>
+  <img src="https://i.imgur.com/9C0J1qZ.png" alt="keyword-tab"/>
 </p>
 
 A typical base file with custom keywords (in this example we use the ones defined above)
