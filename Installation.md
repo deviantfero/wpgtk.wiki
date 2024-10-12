@@ -52,7 +52,7 @@ a script is included that will let you install default templates for most common
 This script is called `wpg-install.sh`, and is available after the installation of `wpgtk`
 
 ```
-  Usage :  wpg-install.sh [options] [--]
+Usage :  /usr/bin/wpg-install.sh [options] [--]
 
   Options:
   -h   Display this message
@@ -60,12 +60,16 @@ This script is called `wpg-install.sh`, and is available after the installation 
   -o   Install openbox templates
   -t   Install tint2 template
   -g   Install gtk template
+  -G   Install linea nord gtk template
   -i   Install icon-set
   -r   Install rofi template
   -I   Install i3 template
   -p   Install polybar template
   -b   Install bspwm template
   -d   Install dunst template
+  -B   Install bpytop template
+  -q   Install qtile template
   -H   Specify hash of wpgtk-templates repository to use
-  ```
+```
+
 You can combine flags in this script to install several templates at the same time. These templates will be installed in their respective folders, and will work with `wpg` without any modifications; your original config files will be backed up as `filename.bak`.
