@@ -106,13 +106,15 @@ After selecting the Template you wish to remove, click the `Remove` button under
 
 ## Restore a Template
 
-If you're coming from a fresh install and keep your `.base` files somewhere
+If you're coming from a fresh install and keep your `.base` files elsewhere
 you are probably gonna want them back without going through the hassle of re-adding them
 so here's an easy way to re-attach this base files to their respective configuration files
 
 ```
-wpg --link ./path/to/basefile.base ./path/to/config
+wpg --link ./path/to/basefile.base ./path/to/config_file
 ```
+**Note:** The `.base` file should **not** be located inside the templates directory.  
+It will be automatically copied or linked
 
 ## Ignore a Template
 
